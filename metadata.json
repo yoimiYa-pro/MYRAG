@@ -1,0 +1,6 @@
+{
+  "name": "企业RAG知识库系统",
+  "description": "企业级检索增强生成(RAG)知识库，支持多格式文档管理、细粒度权限控制、精确溯源以及全面的合规操作审计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
